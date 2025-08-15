@@ -1,0 +1,9 @@
+﻿{
+  "recommendations": [
+    "ms-dotnettools.csharp",
+    "visualstudiotoolsforunity.vstuc",
+    "ms-python.python",
+    "ms-toolsai.jupyter",
+    "editorconfig.editorconfig"
+  ]
+}
